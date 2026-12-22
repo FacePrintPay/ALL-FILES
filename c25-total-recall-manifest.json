@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/ALL-FILES",
+  "stack": [
+    ".md(26232)",
+    ".html(8)",
+    ".json(6)",
+    ".sh(6)"
+  ],
+  "what_it_does": "Sovereign Build: ALL-FILES",
+  "file_count": 26266,
+  "gh_pages_url": "https://faceprintpay.github.io/ALL-FILES/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/BUILD_MANIFEST.json",
+    "recovered://ALL-FILES/INCIDENT_REPORT.md",
+    "recovered://ALL-FILES/INDEX.md",
+    "recovered://ALL-FILES/README.md",
+    "recovered://ALL-FILES/app.js",
+    "recovered://ALL-FILES/app.py",
+    "recovered://ALL-FILES/deploy.sh",
+    "recovered://ALL-FILES/entrypoint_chain.sh",
+    "recovered://ALL-FILES/package-lock.json",
+    "recovered://ALL-FILES/package.json"
+  ],
+  "synced_at": "2026-12-21T21:16:26.168020"
+}
