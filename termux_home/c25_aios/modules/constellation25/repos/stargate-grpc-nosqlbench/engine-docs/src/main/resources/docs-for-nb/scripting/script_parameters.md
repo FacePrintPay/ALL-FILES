@@ -55,7 +55,3 @@ To force _unset_ a parameter, use a similar pattern, but with the value `UNSET` 
 
 If this form is used, then any parameter which has already been provided for `myparam` will be
 removed from the resulting map.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=script_parameters.md

@@ -49,7 +49,3 @@ used. These are abbreviated in metrics as `servicetime`, `waittime`, and
 The `servicetime` metric is the only one which is always present. When a
 rate limiter is used, then additionally `waittime` and `responsetime` are
 reported.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=hifi_metrics.md

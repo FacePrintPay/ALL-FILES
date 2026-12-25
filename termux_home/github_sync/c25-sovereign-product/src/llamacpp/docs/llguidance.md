@@ -51,5 +51,3 @@ See [LLGuidance syntax docs](https://github.com/guidance-ai/llguidance/blob/main
 ## Error Handling
 
 Errors are currently printed to `stderr`, and generation continues. Improved error handling may be added in the future.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=llguidance.md

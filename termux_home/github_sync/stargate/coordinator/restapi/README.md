@@ -26,5 +26,3 @@ is set to `true`. If so, following endpoints WILL be registered to be accessible
 
 Note, however, that this inclusion mechanism is only provided temporarily for the first 2.0.x releases.
 It will be removed during 2.x release cycle once the new architecture's functioning has been fully verified.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

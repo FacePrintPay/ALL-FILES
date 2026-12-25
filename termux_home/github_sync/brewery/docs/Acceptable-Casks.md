@@ -126,5 +126,3 @@ Common reasons to reject a cask from the main `homebrew/cask` repository:
 ### No cask is guaranteed to be accepted
 
 Follow the guidelines above and your submission has a great chance of being accepted. But remember that documentation tends to lag behind current decision-making and we can’t predict every case. Maintainers may override these rules when experience tells us it will lead to a better overall Homebrew.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Acceptable-Casks.md

@@ -17,5 +17,3 @@ GoogleGPT 不收集也不存储任何用户数据。 不会出于个人目标、
 ## 更新
 
 要查看对此政策的修订，请访问 https://github.com/KudoAI/googlegpt/commits/main/docs/zh-cn/PRIVACY.md
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=googlegpt__greasemonkey__docs__zh-cn__PRIVACY.md

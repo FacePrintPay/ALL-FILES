@@ -27,5 +27,3 @@ It's always good to validate your work against the pull requests that bumped the
 * `4.0.9` -> `4.0.10` [stargate/stargate#2602](https://github.com/stargate/stargate/pull/2602)
 * `4.0.1` -> `4.0.3` [stargate/stargate#1647](https://github.com/stargate/stargate/pull/1647)
 * `4.0.4` -> `4.0.7` [stargate/stargate#2329](https://github.com/stargate/stargate/pull/2329)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

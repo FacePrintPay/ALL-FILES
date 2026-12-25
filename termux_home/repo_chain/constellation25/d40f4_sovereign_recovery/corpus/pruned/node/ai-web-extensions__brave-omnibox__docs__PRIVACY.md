@@ -17,5 +17,3 @@ Brave Omnibox does not collect nor store any user data. No information is shared
 ## Updates
 
 To view revisions to this policy, visit https://github.com/adamlui/ai-web-extensions/commits/main/brave-omnibox/docs/PRIVACY.md
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ai-web-extensions__brave-omnibox__docs__PRIVACY.md

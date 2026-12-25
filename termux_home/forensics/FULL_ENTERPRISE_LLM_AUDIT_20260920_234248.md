@@ -363,5 +363,3 @@ Scanning entire filesystem for enterprise LLM artifacts...
 
 ### claude
 **Files Found:** 452
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=FULL_ENTERPRISE_LLM_AUDIT_20260920_234248.md

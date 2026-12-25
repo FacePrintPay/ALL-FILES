@@ -43,7 +43,3 @@ The example JSON looks like:
 ## Workload Parameters
 - `docscount` - the number of documents to write during rampup (default: `10_000_000`)
 - `connections` - number of HTTP2 connections to be shared between the threads (default: `20`) 
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=http-dataapi-soak-test.md

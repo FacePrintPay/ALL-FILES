@@ -37,5 +37,3 @@ Comprehensive AI development framework built entirely on mobile (Termux/Android)
 Full forensic bundle with timestamps, hashes, and proof of work from 2023 Bard sessions through 2026 development.
 
 Sealed for verification and legal protection.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=AIMETAVERSE.md

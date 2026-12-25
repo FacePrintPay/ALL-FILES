@@ -56,5 +56,3 @@ PaTHos is a mobile-first orchestration layer designed to coordinate the 26 Plane
 ## Status
 
 Production-ready. Manages 200+ prototypes across 26 agents.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=PATHOS.md

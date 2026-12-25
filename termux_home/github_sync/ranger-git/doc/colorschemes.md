@@ -138,5 +138,3 @@ modified the colors how I wanted.
 This has the obvious advantage that you need to write less, which results in
 less maintenance work and a greater chance that your colorscheme will work with
 future versions of ranger.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=colorschemes.md

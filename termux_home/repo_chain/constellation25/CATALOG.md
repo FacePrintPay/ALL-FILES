@@ -15,5 +15,3 @@
 - `c25_ensure.py`: The Bulletproof File Guardian.
 - `c25_assist.py`: Termux AI File Assistant.
 - `autonomous_scaffold_engine.py`: The idle-task generator.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CATALOG.md

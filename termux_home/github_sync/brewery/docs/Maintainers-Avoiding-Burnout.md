@@ -55,5 +55,3 @@ can always be done now and a proper fix done tomorrow.
 ---
 
 _Thanks to <https://gist.github.com/ryanflorence/124070e7c4b3839d4573> which influenced this document._
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Maintainers-Avoiding-Burnout.md

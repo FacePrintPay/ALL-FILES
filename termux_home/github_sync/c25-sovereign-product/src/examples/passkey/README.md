@@ -13,5 +13,3 @@ See the following PRs for more info:
 ```bash
 llama-passkey -m ./models/llama-7b-v2/ggml-model-f16.gguf --junk 250
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

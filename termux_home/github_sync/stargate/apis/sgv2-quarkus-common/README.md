@@ -160,5 +160,3 @@ The `info` portions of the Open API definitions are set using the `quarkus.small
 
 The Swagger UI is available at the `/swagger-ui` endpoint.
 Note that Swagger UI is enabled by default in the production profile and can be disabled by setting the `quarkus.swagger-ui.always-include` property to `false`.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

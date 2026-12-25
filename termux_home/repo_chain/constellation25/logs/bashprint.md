@@ -30,5 +30,3 @@
 
 ---
 *Agents can parse this file to auto-correct failed bash syntax, suggest missing `pkg install` dependencies, and align with the user's historical build intent.*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=bashprint.md

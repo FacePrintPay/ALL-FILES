@@ -558,6 +558,3 @@ Drop any .sh or .txt task file there and agents will respond.
 [2026-07-24 18:57:26] 🛑 Stalker Global Agent shutting down...
 [2026-07-24 18:57:41] 🛑 Stalker Global Agent shutting down...
 ```
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=MASTER_BUILD_TIMELINE.md

@@ -180,8 +180,3 @@ existing workload yaml as a starting point and tailor it as needed, and then sav
 This can take on the form of a syntax checking text editor, or as a node-based editor that allows
 you to only add valid elements in the right place. In any case, the yaml form of the workload should
 be accessible.
-
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

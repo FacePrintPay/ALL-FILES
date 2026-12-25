@@ -47,5 +47,3 @@ All work timestamped and hashed from original Bard sessions (2023). Full forensi
 **Contact:** Via GitHub Issues
 
 *Sovereign forever. Built by one person on a mobile device.*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

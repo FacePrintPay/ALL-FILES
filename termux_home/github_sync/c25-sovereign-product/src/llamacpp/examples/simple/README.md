@@ -19,5 +19,3 @@ llama_print_timings: prompt eval time =   655.63 ms /    10 tokens (   65.56 ms 
 llama_print_timings:        eval time =  2180.97 ms /    27 runs   (   80.78 ms per token,    12.38 tokens per second)
 llama_print_timings:       total time =  2891.13 ms
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

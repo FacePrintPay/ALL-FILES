@@ -31,5 +31,3 @@
 ```bash
 bash ~/backups/checkpoint_20260411_004400/scripts/c25-swarm-sync.sh
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=MANIFEST.md

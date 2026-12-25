@@ -721,5 +721,3 @@ These lovely people supported our Kickstarter by giving us £5 or more:
 * Tony Fernandez
 * Arizona Edwards
 * Asaf Ary
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Kickstarter-Supporters.md

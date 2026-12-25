@@ -97,5 +97,3 @@ export MYBUYO_MASTER_KEY=...
 - **Crypto**: 1% network fee + 0.5% platform fee
 - **FX Conversion**: 0.5% spread
 - **Escrow**: 1% of held amount (min $1)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

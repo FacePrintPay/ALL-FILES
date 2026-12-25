@@ -63,5 +63,3 @@ Voting by proxy is permitted, and proxy votes count towards the quorum for the e
 The Homebrew Project Leadership Committee will be chosen by holding a [Meek Single Transferable Vote (STV)](https://en.wikipedia.org/wiki/Counting_single_transferable_votes#Meek) election. The quota (threshold) of votes for a candidate to be elected will be calculated using the [Droop quota](https://en.wikipedia.org/wiki/Droop_quota).
 
 Voting by proxy is permitted, and proxy votes count towards the quorum for the election.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=2021-agm-minutes.md

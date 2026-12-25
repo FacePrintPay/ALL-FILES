@@ -129,5 +129,3 @@ https://github.com/ggml-org/ggml/blob/master/docs/gguf.md
 - Command R Plus support https://github.com/ggml-org/llama.cpp/pull/6491
 - support arch DBRX https://github.com/ggml-org/llama.cpp/pull/6515
 - How to convert HuggingFace model to GGUF format https://github.com/ggml-org/llama.cpp/discussions/2948
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=HOWTO-add-model.md

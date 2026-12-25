@@ -62,6 +62,3 @@ If you would like to see a specific nosqlbench or testing topic added to
 the guidebook, please
 [request docs content](https://github.com/nosqlbench/nosqlbench/issues/new?labels=docs)
 .
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=getting_support.md

@@ -298,5 +298,3 @@ If you add new tests, please favor the lightweight approach.
 
 [Apollo client]: https://www.apollographql.com/docs/android/essentials/get-started-java/
 [Stargate online docs]: https://stargate.io/docs/stargate/1.0/quickstart/quick_start-graphql.html
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

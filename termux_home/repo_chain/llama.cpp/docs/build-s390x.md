@@ -273,5 +273,3 @@ IBM VXE/VXE2 SIMD acceleration depends on the BLAS implementation. It is strongl
 -   ❓ - acceleration unknown, please contribute if you can test it yourself
 
 Last Updated by **Aaron Teo (aaron.teo1@ibm.com)** on Feb 15, 2026.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=build-s390x.md

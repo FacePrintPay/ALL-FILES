@@ -28,5 +28,3 @@
 
 ---
 *End of Inventory. Review this file before proceeding.*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=c25_current_inventory.md

@@ -11,5 +11,3 @@ Votes opposed: 1
 The motion carries.
 
 Meeting adjourned at 20:07 UTC.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=2021-egm-minutes.md

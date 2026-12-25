@@ -87,6 +87,3 @@ This exception is thrown when the YAML was loaded, but the configuration object 
 in-memory YAML document. If this error occurs, it may be a bug in the YAML loader implementation. Please
 [submit a bug report](https://github.com/nosqlbench/nosqlbench/issues/new?labels=bug) with details on the type of YAML
 file you are trying to load.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=99_yaml_diagnostics.md

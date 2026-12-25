@@ -219,4 +219,3 @@ light
 dark
 "
  https://vercel.com/docs/speed-insights/metrics#:~:text=Search...,dark
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=AiKre8tive-Stargate__README.md

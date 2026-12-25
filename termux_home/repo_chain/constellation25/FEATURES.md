@@ -18,5 +18,3 @@
 - **Zero-Scatter Builds**: One source of truth via the Unified Auto-Updater.
 - **Forensic Snapshots**: Every build is hashed and versioned.
 - **Local-First**: No data leaves the device unless explicitly pushed.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=FEATURES.md

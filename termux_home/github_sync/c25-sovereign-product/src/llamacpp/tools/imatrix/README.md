@@ -96,5 +96,3 @@ Weighted averages of Σ(Act²), ZD Score and CosSim are also calculated.
 
 When using these statistics, please note that they are computed on the squared activations, **not on the actual (raw) activations**.
 Whilst the results are still useful, they're less reliable than using the raw values, and in the case of the cosine similarity, could be misleading if the tensor contains opposite vectors.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

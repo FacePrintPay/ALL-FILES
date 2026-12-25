@@ -224,5 +224,3 @@ open http://localhost:3000
 - **Status Page**: `https://status.kre8tivez.space`
 - **Community**: `https://community.kre8tivez.space`
 - **Support**: `support@kre8tivez.space`
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=C25_MASTER_REGISTRY.md

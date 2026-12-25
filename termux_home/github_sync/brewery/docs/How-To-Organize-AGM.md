@@ -161,5 +161,3 @@ It is important that all attendees expecting reimbursement stay in-policy.
 ### Day-of enhancements
 
 * Track dietary requirements centrally for in-person participants
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=How-To-Organize-AGM.md

@@ -244,7 +244,3 @@ Allows for easy branching over multiple functions with specific weights.
 - int -> Zipf(int: numberOfElements, double: exponent, java.lang.String[]...: modslist) -> long
 - long -> Zipf(int: numberOfElements, double: exponent, java.lang.String[]...: modslist) -> int
 - long -> Zipf(int: numberOfElements, double: exponent, java.lang.String[]...: modslist) -> long
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_distributions.md

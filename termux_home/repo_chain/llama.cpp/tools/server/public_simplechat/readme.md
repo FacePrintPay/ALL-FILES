@@ -284,5 +284,3 @@ work.
 ## At the end
 
 Also a thank you to all open source and open model developers, who strive for the common good.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=readme.md

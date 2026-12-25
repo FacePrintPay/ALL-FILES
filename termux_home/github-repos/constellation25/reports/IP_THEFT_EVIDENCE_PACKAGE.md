@@ -39,5 +39,3 @@ SCREENSHOT EVIDENCE:
 - Platform: ChatGPT (OpenAI)
 - Content: C25 execution/registry architecture
 - Date: Thu Sep  3 00:45:31 EDT 2026
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=IP_THEFT_EVIDENCE_PACKAGE.md

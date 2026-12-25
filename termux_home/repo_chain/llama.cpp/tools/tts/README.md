@@ -115,5 +115,3 @@ And to play the audio we can again use aplay or any other media player:
 ```console
 $ aplay output.wav
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

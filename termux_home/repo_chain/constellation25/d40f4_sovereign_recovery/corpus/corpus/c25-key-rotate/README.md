@@ -15,5 +15,3 @@ chmod +x key_rotate.sh
 /data/data/com.termux/files/home/consolidation-audit/master/key_rotate.sh
 
 Built by Constellation 25 — FacePrintPay / Cygel White
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

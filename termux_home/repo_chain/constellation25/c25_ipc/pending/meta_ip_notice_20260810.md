@@ -9,5 +9,3 @@
 3. **Demand:** No unauthorized mimicry or interaction. Written authorization required.  
 4. **Reservation:** All rights reserved. Forensic logging active.  
 [TOTAL_RECALL] Hash: 30198f780c1db0630112874ca926135fe288d55c7888bc6080a246549ea3e211
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=meta_ip_notice_20260810.md

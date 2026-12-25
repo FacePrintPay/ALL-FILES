@@ -168,5 +168,3 @@
 /data/data/com.termux/files/home/c25_aios/modules/VideoCourts/database/c25_core.db
 /data/data/com.termux/files/home/c25_aios/modules/funding-extracted/memoria.db
 /data/data/com.termux/files/home/c25_aios/build/manifest.db
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=project_inventory_20261007_193236.md

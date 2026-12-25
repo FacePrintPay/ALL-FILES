@@ -65,6 +65,3 @@ content, the type of element returned by the NBIO API is a _Content_
 object. However, it provides convenient accessors for getting content when
 needed. Remote content will be read lazily only once per NBIO result.
 Local content is also read lazily, but it is not cached until GC.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=nbio_api.md

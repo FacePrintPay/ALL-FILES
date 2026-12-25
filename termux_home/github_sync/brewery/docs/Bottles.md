@@ -99,5 +99,3 @@ Commonly used `pour_bottle?` conditions can be added as preset symbols to the `p
 pour_bottle? only_if: :default_prefix
 pour_bottle? only_if: :clt_installed
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Bottles.md

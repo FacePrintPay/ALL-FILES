@@ -406,5 +406,3 @@ Use this slug to add models: danbev/testcollection-68930fcf73eb3fc200b9956d
 🎉 Model added successfully!
 
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

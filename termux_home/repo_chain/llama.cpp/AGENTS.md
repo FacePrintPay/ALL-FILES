@@ -80,5 +80,3 @@ For related documentation on building, testing, and guidelines, please refer to:
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [Build documentation](docs/build.md)
 - [Server development documentation](tools/server/README-dev.md)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=AGENTS.md

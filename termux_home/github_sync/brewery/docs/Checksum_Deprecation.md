@@ -16,5 +16,3 @@ individual formula until the checksum is migrated.
 
 This means custom taps, local custom formulae, etc. need to be migrated to use
 _SHA-256_ before you can install them.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Checksum_Deprecation.md

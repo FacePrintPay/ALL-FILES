@@ -25,5 +25,3 @@ These terms and conditions are effective as of 2021-10-17
 **Contact Us**
 
 If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at kaungkhantjc@gmail.com.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=terms_and_conditions.md

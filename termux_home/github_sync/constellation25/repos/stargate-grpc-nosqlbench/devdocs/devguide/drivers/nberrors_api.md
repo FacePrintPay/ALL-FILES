@@ -32,6 +32,3 @@ pseudo-code explains this pattern.
        cycle.
     4. In any case, when the cycle is complete, always return the cycle
        code in the error detail, or 0 if no error was found
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=nberrors_api.md

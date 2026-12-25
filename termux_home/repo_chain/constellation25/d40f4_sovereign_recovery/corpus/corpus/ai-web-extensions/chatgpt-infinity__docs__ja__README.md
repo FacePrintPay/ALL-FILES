@@ -298,5 +298,3 @@ ChatGPT Infinity は、強力な [chatgpt.js](https://github.com/KudoAI/chatgpt.
   
 <a href="https://github.com/adamlui/ai-web-extensions">**その他の ChatGPT アドオン**</a> / 
 <a href="#top">トップに戻る ↑</a>
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=chatgpt-infinity__docs__ja__README.md

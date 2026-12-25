@@ -5,5 +5,3 @@
 4. **Deployment**: Ensure the code is stateless if deploying to Vercel, 
    or persistent if hosting locally via Termux.
 5. **Output**: Save the main script as 'bot_main.sh' or 'bot_main.py'.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=AGENT_INSTRUCTIONS.md

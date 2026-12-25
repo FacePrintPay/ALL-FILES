@@ -212,5 +212,3 @@ npm run test:aimetaverse
 ---
 
 *Version: 1.0.0 | Last Updated: 2026-06-26*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

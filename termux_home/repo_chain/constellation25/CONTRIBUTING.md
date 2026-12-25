@@ -7,5 +7,3 @@ We are a closed-loop sovereign mesh. To contribute:
 4. Submit a pull request to the **main** branch.
 
 *Note: All contributions are hashed and stored in the TotalRecall forensic vault.*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CONTRIBUTING.md

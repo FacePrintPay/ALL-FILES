@@ -158,5 +158,3 @@ for each class in your module.
 logic from another implemented module. The code is a bit difficult to follow, but
 it's purpose is pretty straightforward which is just to build a bunch of classes
 at runtime that are specialized to each test case.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

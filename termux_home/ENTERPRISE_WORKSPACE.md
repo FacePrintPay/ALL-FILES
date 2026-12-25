@@ -119,5 +119,3 @@ Generated: Sun Sep  6 19:00:05 EDT 2026
 - Pathos (Virtual Platform)
 - TotalRecall (Forensic Engine)
 - SovereignGTP (Licensing & Mesh)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ENTERPRISE_WORKSPACE.md

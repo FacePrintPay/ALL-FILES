@@ -72,5 +72,3 @@ bash ~/constellation25/scripts/sovereign-final-clean-rebuild.sh
 # Check storage
 c25  # → Option 8
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=QUICKSTART.md

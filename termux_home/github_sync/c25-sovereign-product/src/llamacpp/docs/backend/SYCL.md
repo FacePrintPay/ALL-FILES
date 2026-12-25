@@ -792,5 +792,3 @@ Please add the `[SYCL]` prefix/tag in issues/PRs titles to help the SYCL contrib
 ## TODO
 
 - Review ZES_ENABLE_SYSMAN: https://github.com/intel/compute-runtime/blob/master/programmers-guide/SYSMAN.md#support-and-limitations
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SYCL.md

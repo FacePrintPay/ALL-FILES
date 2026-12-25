@@ -48,5 +48,3 @@ Some formulae or build tools record paths specific to the build environment in c
 This allows for some bottles to be used by users that may have Homebrew installed in a non-default prefix. It also results in bit-for-bit identical bottles between platforms where the location of Homebrew is the only difference.
 
 This search and replace process occurs automatically and does not require any additional action from formula authors to use it.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Reproducible-Builds.md

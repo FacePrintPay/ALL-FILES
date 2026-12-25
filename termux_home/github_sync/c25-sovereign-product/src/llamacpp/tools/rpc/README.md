@@ -101,6 +101,3 @@ Use the `GGML_RPC_DEBUG` environment variable to enable debug messages from `rpc
 ```bash
 $ GGML_RPC_DEBUG=1 bin/rpc-server
 ```
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -83,5 +83,3 @@ Distributed under proprietary AI IP frameworks (Z-Series Filing)
 ### ✊🏾 “My AI. My Rules.”
 
 Built by the visionary mind of **#MrGGTP**, this repo reflects a sovereign digital legacy — code, voice, and mission, forged into infrastructure.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=aikre8tive__README.md

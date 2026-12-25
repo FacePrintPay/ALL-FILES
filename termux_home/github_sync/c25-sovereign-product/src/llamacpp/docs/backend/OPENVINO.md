@@ -387,5 +387,3 @@ The following tools work with the OpenVINO backend on CPU, GPU, NPU:
 - Accuracy validation
 - Broader quantization coverage
 - Support for additional model architectures
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=OPENVINO.md

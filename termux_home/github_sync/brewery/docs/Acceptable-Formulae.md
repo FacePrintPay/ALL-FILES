@@ -91,5 +91,3 @@ Increasingly, though: this can be (too) hard. Homebrew's primary mission is to b
 ## Sometimes there are exceptions
 
 Even if all criteria are met we may not accept the formula. Even if some criteria are not met we may accept the formula. New formulae are held to a higher standard than existing formulae. Documentation will lag behind current decision-making. Although some rejections may seem arbitrary or strange they are based on years of experience making Homebrew work acceptably for our users.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Acceptable-Formulae.md

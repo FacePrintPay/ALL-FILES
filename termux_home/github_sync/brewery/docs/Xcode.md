@@ -12,5 +12,3 @@ When a new Xcode release is made, the following things need to be updated:
   * `OS::Mac::Xcode.latest_version`
   * `OS::Mac::CLT.latest_clang_version`
   * `OS::Mac::Xcode.detect_version_from_clang_version`
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Xcode.md

@@ -110,7 +110,3 @@ of what happens when it is run.
    script waits for a to complete its 100K cycles.
 5. b is immediately stopped.
 6. Because all activities are stopped or complete, and the script is complete, the scenario exits.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cli_scripting.md

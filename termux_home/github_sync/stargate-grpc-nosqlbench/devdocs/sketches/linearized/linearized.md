@@ -232,7 +232,3 @@ advanced scenarios:
 * Completion Stages that support the op API should come from built-in
   template implementations that already include metrics options, logging
   support, etc.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=linearized.md

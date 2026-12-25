@@ -24,5 +24,3 @@
 ---
 
 - [ ] I would like to request that my diagnostic build log is removed before merging
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=pull_request_template.md

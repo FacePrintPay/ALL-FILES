@@ -21,5 +21,3 @@
 - Architecture: 25-agent swarm, TotalRecall forensic logging
 - Patterns: Intent routing, fallback execution, immutable audit
 - Trade-offs: Offline-first vs cloud sync, speed vs verification
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SYSTEM-DESIGN-RESOURCES.md

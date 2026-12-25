@@ -110,6 +110,3 @@ The table below lists the configurable values supported by this chart:
 | `autoscaling.targetCPUUtilizationPercentage` | Average target CPU utilization to trigger upscaling or downscaling                                              | `80`                                                     |
 | `ingress.enabled` | Set to true to enable ingress                                                                                   | `false`                                                  |
 | `ingress.ingressClassName` | Ingress controller class name                                                                                   | `nginx`                                                  |
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

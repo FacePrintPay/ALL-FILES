@@ -47,6 +47,3 @@ patterns, data skew, and other dataset details before you change back to
 cql mode and turn up the settings for a higher scale test. It takes away
 the guess work about what your test is actually doing, and it works for
 all drivers.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=portable_workloads.md

@@ -22,5 +22,3 @@
   Jonathan Chang moved that Ladislas de Toldi and Zach Auten be invited to join Homebrew as members.
 
   Motion carried unanimously.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=2019-plc-minutes.md

@@ -1415,5 +1415,3 @@ When the token for a new cask would otherwise conflict with the token of an alre
 If the token for a piece of unofficial software that interacts with a popular service would make it look official and the vendor is not authorised to use the name, [a prefix must be added](Acceptable-Casks.md#forks-and-apps-with-conflicting-names) for disambiguation.
 
 In cases where the prefix is ambiguous and would make the app appear official, the `-unofficial` suffix may be used.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Cask-Cookbook.md

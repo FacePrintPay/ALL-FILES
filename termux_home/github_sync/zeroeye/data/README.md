@@ -52,5 +52,3 @@ gpg -d backup/tent_production_20240101.sql.gz | gunzip | psql -h localhost tent_
 ```
 
 The GPG key ID is stored in the team vault under `secret/database/backup-key`.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

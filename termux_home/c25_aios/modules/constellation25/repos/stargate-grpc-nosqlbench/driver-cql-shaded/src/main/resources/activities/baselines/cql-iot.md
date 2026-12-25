@@ -87,9 +87,3 @@ with discrete histogram values per interval.
 
 - In order for this test to show useful performance contrasts, it has to be ramped to steady-state.
 - Ingest of 1G rows yields an on-disk data density of 20.8 GB using default compression settings.
-
-
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cql-iot.md

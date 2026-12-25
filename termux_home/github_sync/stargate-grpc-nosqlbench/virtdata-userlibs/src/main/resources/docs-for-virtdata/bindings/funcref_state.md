@@ -381,7 +381,3 @@ Reads a long variable from the input, hashes and scales it to the unit interval 
 Reads a long variable from the thread local variable map, hashes and scales it to the unit interval 0.0d - 1.0d, then uses the result to determine whether to return UNSET.value or the input value.
 
 - java.lang.Object -> UnsetOrPass(double: ratio, java.lang.String: varname) -> java.lang.Object
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_state.md

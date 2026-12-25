@@ -172,5 +172,3 @@ export APIR_LLAMA_CPP_LOG_TO_FILE="/tmp/ggml.log"
 # Guest configuration
 export GGML_REMOTING_USE_APIR_CAPSET=1
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=configuration.md

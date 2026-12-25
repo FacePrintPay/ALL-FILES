@@ -96,5 +96,3 @@ Virtualenv has a `--system-site-packages` switch to allow "global" (i.e. Homebre
 ## Why is Homebrew's Python being installed as a dependency?
 
 Formulae that declare an unconditional dependency on the `python` formula are bottled against Homebrew's Python 3.y and require it to be installed.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Homebrew-and-Python.md

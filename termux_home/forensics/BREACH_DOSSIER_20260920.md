@@ -108,5 +108,3 @@ Hashing user-provided evidence (screenshots, logs, docs)...
 
 ## 4. MASTER HASH
 0a3106259df51391a57d50864602d5770510a6712748f5db42109f0cf84af467  /data/data/com.termux/files/home/forensics/BREACH_DOSSIER_20260920.md
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=BREACH_DOSSIER_20260920.md

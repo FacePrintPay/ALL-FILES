@@ -91,5 +91,3 @@ PRs that fix style and usage throughout a document or multiple documents are oka
 Giving style and usage feedback on a PR or commit that involves documents is okay and encouraged. But keep in mind that these are just guidelines, and for any change, the author may have made a deliberate choice to break these rules in the interest of understandability or aesthetics.
 
 <!-- vale on -->
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Prose-Style-Guidelines.md

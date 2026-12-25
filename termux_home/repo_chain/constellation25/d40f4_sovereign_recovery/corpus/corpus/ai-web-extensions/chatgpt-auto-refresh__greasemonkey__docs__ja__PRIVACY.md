@@ -18,5 +18,3 @@ ChatGPT Auto Refreshは、ユーザーデータを収集または保存しませ
 ## 更新
 
 このポリシーの改訂を表示するには、https://github.com/adamlui/chatgpt-auto-refresh/commits/main/docs/ja/PRIVACY.md にアクセスしてください。
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=chatgpt-auto-refresh__greasemonkey__docs__ja__PRIVACY.md

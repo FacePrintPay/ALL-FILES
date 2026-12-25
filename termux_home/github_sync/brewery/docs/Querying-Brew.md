@@ -63,5 +63,3 @@ brew info --json=v1 --installed | jq "map(select(.keg_only == false and .linked_
 By using the JSON output, queries can be made against Homebrew with less risk of being broken due to Homebrew code changes, and without needing to understand Homebrew's Ruby internals.
 
 If the JSON output does not provide some information that it ought to, please submit a request, preferably with a patch to add the desired information.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Querying-Brew.md

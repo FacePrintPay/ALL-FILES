@@ -32,9 +32,3 @@ iteration of a workload. This corresponds to a single operation executed accordi
 The **cycles** metric is a timer that starts counting at the start of a cycle, before any specific activity behavior has
 control. It stops timing once the logical cycle is complete. This includes and additional phases that are executed by
 multi-phase actions.
-
-
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=standard_metrics.md

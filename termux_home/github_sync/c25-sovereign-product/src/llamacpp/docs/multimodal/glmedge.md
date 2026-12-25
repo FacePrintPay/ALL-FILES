@@ -41,5 +41,3 @@ python convert_hf_to_gguf.py ../model_path
 ```
 
 Now both the LLM part and the image encoder are in the `model_path` directory.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=glmedge.md

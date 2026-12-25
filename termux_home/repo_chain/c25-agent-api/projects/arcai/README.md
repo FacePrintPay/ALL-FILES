@@ -113,5 +113,3 @@ export ARCAI_MASTER_KEY=...
 | Warm | Monthly access | $0.01/GB | <1 minute |
 | Cold | Annual archive | $0.004/GB | <1 hour |
 | Deep Cold | Compliance/WORM | $0.002/GB | <12 hours |
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

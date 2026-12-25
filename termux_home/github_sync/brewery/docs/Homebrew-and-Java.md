@@ -7,5 +7,3 @@ Most Java-based packages in Homebrew use the default Homebrew-provided `openjdk`
 ## Executing commands using a different JDK
 
 In situations where the user wants to override the use of the Homebrew-provided JDK, setting the `JAVA_HOME` environment variable will cause the specified location to be used as the Java home directory instead of the version of `openjdk` specified as a dependency.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Homebrew-and-Java.md

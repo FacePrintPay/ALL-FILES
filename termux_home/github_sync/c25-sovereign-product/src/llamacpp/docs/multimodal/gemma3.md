@@ -49,5 +49,3 @@ cmake --build build --target llama-mtmd-cli
 # run it
 ./build/bin/llama-mtmd-cli -m {text_model}.gguf --mmproj mmproj.gguf --image your_image.jpg
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=gemma3.md

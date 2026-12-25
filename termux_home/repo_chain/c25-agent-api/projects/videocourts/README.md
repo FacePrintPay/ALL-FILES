@@ -78,5 +78,3 @@ export MCP_INDEX_PATH="./my_ecosystem_vdb"
 - GDPR Compliant (Right to be Forgotten protocols)
 - SOC2 Type II Ready
 - HIPAA Compliant (for medical dispute modules)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -24,5 +24,3 @@ Alternative instructions using `pr-pull`:
 The exact atom may be different.
 
 This can be caused by passing the obsolete `-s` option to the linker and can be fixed [using `inreplace`](https://github.com/Homebrew/homebrew-core/commit/c4ad981d788b21a406a6efe7748f2922986919a8).
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Common-Issues-for-Core-Contributors.md

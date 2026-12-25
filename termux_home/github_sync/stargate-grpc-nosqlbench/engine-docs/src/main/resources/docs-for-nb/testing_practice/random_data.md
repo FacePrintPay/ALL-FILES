@@ -55,8 +55,3 @@ The main phase is selected differently. In the main phase, you don't want to add
 The distinction between these two types of bindings should tell you something about the binding capabilities. You can really do what ever you want as long as you can stitch the right functions together to get there. Although the data produced by some of the functions (like `Hash()` for example) look random, it is not. It is, however, effectively random enough for most distributed systems performance testing.
 
 If you need to add randomization to fields, it doesn't hurt to add an additional `Hash()` to the front. Just be advised that the same constructions from one binding recipe to the next will yield the same outputs, so season to taste.
-
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=random_data.md

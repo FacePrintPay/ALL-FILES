@@ -17,5 +17,3 @@ You.com Omnibox किसी भी उपयोगकर्ता डेटा 
 ## अपडेट
 
 इस नीति में संशोधन देखने के लिए, https://github.com/adamlui/ai-web-extensions/commits/main/you.com-omnibox/firefox/docs/hi/PRIVACY.md पर जाएं
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=you.com-omnibox__firefox__docs__hi__PRIVACY.md

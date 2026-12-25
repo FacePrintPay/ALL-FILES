@@ -80,5 +80,3 @@ brew install username/repo/vim       # installs from your custom repository
 As a result, we recommend you give new names to customized formulae if you want to make
 them easier to install. Note that there is (intentionally) no way of replacing
 dependencies of core formulae with those from other taps.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Taps.md

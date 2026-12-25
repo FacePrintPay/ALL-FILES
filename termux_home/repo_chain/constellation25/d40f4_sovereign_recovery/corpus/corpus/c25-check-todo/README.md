@@ -15,5 +15,3 @@ chmod +x check_todo.sh
 /data/data/com.termux/files/home/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zerocopy-0.8.39/ci/check_todo.sh
 
 Built by Constellation 25 — FacePrintPay / Cygel White
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -123,5 +123,3 @@ If they are interested in doing security work:
 - Invite them to the [`homebrew` private 1Password](https://homebrew.1password.com/people) and add them to the "security" group.
 
 See [Homebrew Governance](Homebrew-Governance.md) for when an individual's membership expires.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=New-Maintainer-Checklist.md

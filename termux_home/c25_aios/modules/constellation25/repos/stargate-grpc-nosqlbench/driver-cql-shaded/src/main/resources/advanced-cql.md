@@ -95,5 +95,3 @@ local thread based on contents
 - subquery-concurrency - Allow subqueries to execute with concurrency, up to
   the level specified.
   default: 1
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=advanced-cql.md

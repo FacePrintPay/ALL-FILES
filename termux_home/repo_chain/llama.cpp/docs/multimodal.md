@@ -114,5 +114,3 @@ NOTE: some models may require large context window, for example: `-c 8192`
 ## Finding more models:
 
 GGUF models on Huggingface with vision capabilities can be found here: https://huggingface.co/models?pipeline_tag=image-text-to-text&sort=trending&search=gguf
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=multimodal.md

@@ -13,9 +13,3 @@ will save a value, that action only occurs if some statement with this named bin
 
 For example, if you have an account records and transaction records, where you want to save the account identifier to
 use within the transaction inserts, you must ensure that each account binding is used within the thread first.
-
-
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_state.md

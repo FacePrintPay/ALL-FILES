@@ -53,5 +53,3 @@ llama_memory_breakdown_print: | memory breakdown [MiB] | total   free     self  
 llama_memory_breakdown_print: |   - CUDA0 (RTX 4090)   | 24077 =  945 + (19187 = 17904 +     384 +     898) +        3945 |
 llama_memory_breakdown_print: |   - Host               |                 58271 = 58259 +       0 +      12                |
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

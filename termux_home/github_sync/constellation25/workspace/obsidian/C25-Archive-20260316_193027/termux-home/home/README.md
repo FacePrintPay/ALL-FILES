@@ -7,6 +7,3 @@ If Constellation-25 has been useful to you, consider supporting its continued de
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/YOUR_BMC_HANDLE)
 
 Thank you for any support — it helps cover time, tools, and motivation!
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

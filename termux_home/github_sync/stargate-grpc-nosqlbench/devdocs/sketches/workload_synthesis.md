@@ -200,12 +200,3 @@ The point of explaining this at this fundamental level of detail is make it clea
 
 To be precise, the data used within operations will be called **op data**.  In contrast, the term **dataset** will be taken to mean data as it resides within storage, distinct
 from op data.
-
-
-
-
- 
- 
- 
- 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=workload_synthesis.md

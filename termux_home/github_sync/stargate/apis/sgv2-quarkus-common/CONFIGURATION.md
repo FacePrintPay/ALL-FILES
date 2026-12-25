@@ -105,5 +105,3 @@ export QUARKUS_LOG_CATEGORY__IO_STARGATE_SGV2_API_COMMON_LOGGING_LOGGINGFILTER__
 | Property                             | Type      | Default | Description                                                                                                                       |
 |--------------------------------------|-----------|---------|-----------------------------------------------------------------------------------------------------------------------------------|
 | `stargate.exception-mappers.enabled` | `boolean` | `unset` | If set to `false` it disables all common exception mappers defined. You would need to define your own exception mapping strategy. |
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CONFIGURATION.md

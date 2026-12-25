@@ -90,5 +90,3 @@ Due to [known issues](https://github.com/microsoft/WSL/issues/8219) with WSL 1, 
 
 - [@HomebrewOnLinux on Twitter](https://twitter.com/HomebrewOnLinux)
 - [Homebrew/discussions (forum)](https://github.com/orgs/Homebrew/discussions/categories/linux)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Homebrew-on-Linux.md

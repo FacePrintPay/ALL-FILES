@@ -46,7 +46,3 @@ SQLState codes ([postgresql java doc](https://www.postgresql.org/docs/9.4/errcod
 These are common with CockroachDB
 ([doc](https://www.cockroachlabs.com/docs/stable/error-handling-and-troubleshooting.html#transaction-retry-errors)).
 4. `stop` - stop the activity for any other error or if max retries are exceeded
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cockroachdb.md

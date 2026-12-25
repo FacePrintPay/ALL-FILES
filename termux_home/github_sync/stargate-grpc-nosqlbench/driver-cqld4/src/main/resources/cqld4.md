@@ -15,7 +15,3 @@ fit with version 4 of the driver. Most users who do basic testing with
 direct CQL syntax should see few issues, but advanced testers will need
 to consult this documentation specifically to understand the differences
 between `cqld4` NB features and `cql` NB features.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=cqld4.md

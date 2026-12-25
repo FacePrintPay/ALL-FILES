@@ -47,5 +47,3 @@ Section Intentionally Left Blank
   - *Maintainers*: Contributors with any kind of decision-making authority in the project.
 
 [openjs foundation]: https://openjsf.org
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=PROJECT_CHARTER.md

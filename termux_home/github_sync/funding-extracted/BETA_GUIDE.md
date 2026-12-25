@@ -197,5 +197,3 @@ echo "FEEDBACK: $YOUR_MESSAGE" >> ~/constellation25/logs/beta_feedback.log
 
 *Constellation25 — Sovereign. Local-first. Cloud-optional.*  
 *Built on Termux. Owned by u0_a510. SHA256 anchored.*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=BETA_GUIDE.md

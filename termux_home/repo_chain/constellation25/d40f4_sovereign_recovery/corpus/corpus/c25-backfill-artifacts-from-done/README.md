@@ -15,5 +15,3 @@ chmod +x backfill_artifacts_from_done.sh
 /data/data/com.termux/files/home/cygnus_20260218_034820/extracted/Sovereign_AI_Runner_Stack_v1/agents/backfill_artifacts_from_done.sh
 
 Built by Constellation 25 — FacePrintPay / Cygel White
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

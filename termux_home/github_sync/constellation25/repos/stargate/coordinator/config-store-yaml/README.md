@@ -102,5 +102,3 @@ spec:
 
 Finally, when it is mounted into a file system, the `ConfigStoreActivator` can locate the file under:
 `/etc/stargate/stargate-config.yaml` and start the `ConfigStoreYaml` service.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

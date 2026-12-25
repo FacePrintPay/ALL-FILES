@@ -21,5 +21,3 @@ Build-specific: 57
 ## The Meta-Achievement
 This build was created BY the system FOR the system.
 Autonomous self-construction via prompt execution.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=BUILD_COMPLETE.md

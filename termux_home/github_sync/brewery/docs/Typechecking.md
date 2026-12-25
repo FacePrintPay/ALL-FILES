@@ -69,5 +69,3 @@ Sorbet reports type errors along with an error reference code, which can be used
 - The tips above are very generic and apply to lots of cases. For some common gotchas when using Sorbet, refer to the [Sorbet Error Reference](https://sorbet.org/docs/error-reference) and [FAQ](https://sorbet.org/docs/faq).
 
 [Sorbet Documentation]: https://sorbet.org/docs/overview
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Typechecking.md

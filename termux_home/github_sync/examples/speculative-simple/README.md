@@ -10,5 +10,3 @@ Demonstration of basic greedy speculative decoding
     --sampling-seq k --top-k 1 -fa --temp 0.0 \
     -ngld 99 --draft-max 16 --draft-min 5 --draft-p-min 0.9
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

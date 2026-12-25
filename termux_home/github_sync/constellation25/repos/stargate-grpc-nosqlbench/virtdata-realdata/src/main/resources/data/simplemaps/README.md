@@ -12,6 +12,3 @@ Database is offered free of charge conditional on a link back to https://simplem
 Customer uses the data internally, the backlink must be placed on the organization's website on a
 page that can be easily found though links on the root domain. The link must be clearly visible to
 the human eye. The backlink must be placed before the Customer uses the Database in production.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

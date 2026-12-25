@@ -142,5 +142,3 @@ But even without all the adjustments, making this its own module would face prob
 dependencies would have to be factored out. And, it is fragile. The custom unmarshaling code knows what
 types it expects. A design that return an 'any' on unexpected types would match the json
 'ignore unexpected values' philosophy better, but the Go code would need extra checking.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -160,5 +160,3 @@ This project is licensed under the MIT License.
 ---
 
 *The AI Metaverse Project is a visionary initiative that aims to create a virtual world powered by artificial intelligence, transforming the way we interact with technology and with each other. The project's potential to revolutionize various fields, such as education, training, and entertainment, makes it an exciting endeavor with the potential to shape the future of human-AI interaction.*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

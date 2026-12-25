@@ -25,5 +25,3 @@ Ursa Major: Manages and updates the AI Metaverse documentation.
 Lynx: Identifies and trends emerging technologies for integration into the AI Metaverse.
 Perseus: Generates code for implementing new features and functionalities.
 Cassiopeia: Ensures compliance with ethical and legal regulations 
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

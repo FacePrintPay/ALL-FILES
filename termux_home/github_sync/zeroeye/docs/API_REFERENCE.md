@@ -395,5 +395,3 @@ Send an authentication message after connecting:
 | `account.orders` | User's order updates | Real-time |
 | `account.positions` | User's position updates | Real-time |
 | `account.notifications` | User notifications | Real-time |
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=API_REFERENCE.md

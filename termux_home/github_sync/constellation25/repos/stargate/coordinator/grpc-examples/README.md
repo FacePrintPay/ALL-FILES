@@ -250,4 +250,3 @@ Please note, that at the end we have a `completed` emitted. This is called by th
 [query.proto]: ../grpc-proto/proto/query.proto
 [StreamObserver]: https://grpc.github.io/grpc-java/javadoc/io/grpc/stub/StreamObserver.html
 [Batch Documentation]: https://docs.datastax.com/en/dse/6.0/cql/cql/cql_reference/cql_commands/cqlBatch.html
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

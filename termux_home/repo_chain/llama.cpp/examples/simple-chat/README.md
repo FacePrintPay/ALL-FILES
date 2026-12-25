@@ -5,5 +5,3 @@ The purpose of this example is to demonstrate a minimal usage of llama.cpp to cr
 ```bash
 ./llama-simple-chat -m Meta-Llama-3.1-8B-Instruct.gguf -c 2048
 ...
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -280,5 +280,3 @@ ninja
 - Optimization for Q6_K
 - Support and optimization for Q4_K
 - Improve flash attention
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=OPENCL.md

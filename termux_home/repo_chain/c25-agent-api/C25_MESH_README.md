@@ -175,5 +175,3 @@ def ai_enhanced_task(self, task: str):
 - ✅ Global awareness enabled
 - ✅ Inter-agent communication ready
 - ✅ Endpoint discovery functional
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=C25_MESH_README.md

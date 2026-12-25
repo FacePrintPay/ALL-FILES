@@ -96,5 +96,3 @@ All agents integrate with **PaTHos OS** for orchestration, monitoring, and auton
 **Monitoring:** Real-time dashboards (PaTHos)  
 **Deployment:** Docker containers + Termux native  
 **Coordination:** Event-driven architecture
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=AGENTS.md

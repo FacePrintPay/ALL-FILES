@@ -82,7 +82,3 @@ Create a {@code Set} from a long based on two functions, the first to determine 
 
 - long -> StringSet(java.util.function.LongToIntFunction: sizeFunc, java.util.function.LongFunction<java.lang.Object>: valueFunc) -> java.util.Set<java.lang.String>
   - *ex:* `StringSet(HashRange(3,7),Add(15L))` - *create a set between 3 and 7 elements of String representations of Long values*
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_collections.md

@@ -220,5 +220,3 @@ cd $BREW_VIRGL_DIR
 mv $VIRGL_LIB ${VIRGL_LIB}.orig
 ln -s $VIRGL_BUILD_DIR/src/$VIRGL_LIB
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=development.md

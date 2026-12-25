@@ -17,5 +17,3 @@ The agents generate suggestions every 60 seconds. Review them here:
 
 ## 5. Pushing to the Sovereign Cloud
 `bash ~/constellation25/unified_push.sh`
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=QUICKSTART.md

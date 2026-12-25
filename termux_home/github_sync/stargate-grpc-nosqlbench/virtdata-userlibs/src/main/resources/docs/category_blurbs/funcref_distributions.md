@@ -81,7 +81,3 @@ is used in mathematics and statistics, but more tailored to modern system capabi
 interval, we simply use the interval of all positive longs. This provides more compatibility with other functions in
 VirtData, including hashing functions. Internally, this value is automatically converted to a unit interval variate as
 needed to work well with the distributions from Apache Math.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_distributions.md

@@ -39,4 +39,3 @@ Note that this project uses Java 17, please ensure that you have the target JDK 
 | [sgv2-docsapi](sgv2-docsapi)               | The Stargate Docs API provides a document store on top of Cassandra.               |
 | [sgv2-graphqlapi](sgv2-graphqlapi)         | The Stargate GraphQL API provides access to Cassandra data using GraphQL queries.  |
 | [sgv2-restapi](sgv2-restapi)               | The Stargate REST API provides an HTTP interface for accessing Cassandra data.     |
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

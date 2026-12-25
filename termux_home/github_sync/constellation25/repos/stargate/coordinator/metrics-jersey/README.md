@@ -122,5 +122,3 @@ Note that you need to set the `-Dstargate.metrics.http_tag_provider.id` property
 |---|---|---|
 | `stargate.metrics.http_server_requests_path_param_tags` | Not set | Expects lists of path parameters in the form `param1,param2` to extract and add as tags for each request. |
 | `stargate.metrics.http_server_requests_header_tags` | Not set | Expects lists of header names in the form `header1,header2` to extract and add as tags for each request. |
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

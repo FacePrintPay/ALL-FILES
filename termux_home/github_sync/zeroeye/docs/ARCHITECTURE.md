@@ -330,5 +330,3 @@ The migration tracker is available in the internal wiki under "v1 API
 Migration Status." As of the last update, 23 of 27 known v1 API clients
 have been migrated. The remaining 4 clients have been contacted but have
 not responded to the migration request.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ARCHITECTURE.md

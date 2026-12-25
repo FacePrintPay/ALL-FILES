@@ -33,5 +33,3 @@ Finally, make sure to thank the contributor for submitting a PR!
 ## Other Tips
 
 A maintainer can easily rebase a PR onto the latest `master` branch by adding a `/rebase` comment. `BrewTestBot` will automatically rebase the PR and add a reaction to the comment once the rebase is in progress and complete.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Homebrew-homebrew-cask-Maintainer-Guide.md

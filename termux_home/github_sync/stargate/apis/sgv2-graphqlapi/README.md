@@ -517,6 +517,3 @@ The extension setups the health endpoints under `/stargate/health`.
 [Related guide](https://quarkus.io/guides/openapi-swaggerui)
 
 This project disables the OpenAPI and SwaggerUI, due to the availability of the GraphQL Playground.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

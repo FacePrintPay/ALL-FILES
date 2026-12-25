@@ -751,5 +751,3 @@ For even more epic ChatGPT apps, visit: https://github.com/adamlui/ai-web-extens
 
 <a href="https://github.com/adamlui/userscripts">**More userscripts**</a> / 
 <a href="#top">Back to top ↑</a>
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=duckduckgpt__docs__README.md

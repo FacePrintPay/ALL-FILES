@@ -725,5 +725,3 @@ npm run security:audit
 ---
 
 *This manifest is auto-generated from the C25 Sovereign Path Mesh registry. For real-time updates, visit https://mesh.kre8tivez.space/manifest*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=C25_COMPLETE_BUILD_MANIFEST.md

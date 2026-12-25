@@ -217,5 +217,3 @@ Please add the **[ZenDNN]** prefix/tag in issues/PRs titles to help the ZenDNN-t
 ## TODO
 
 - Expand operation support beyond MUL_MAT (attention operations, activations, etc.)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ZenDNN.md

@@ -88,6 +88,3 @@ ERROR: manifest for stargateio/coordinator-dse-68:2.0.1-SNAPSHOT not found: mani
 ```
 
 you are trying to deploy a version that is neither publicly available (official release) nor built locally.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

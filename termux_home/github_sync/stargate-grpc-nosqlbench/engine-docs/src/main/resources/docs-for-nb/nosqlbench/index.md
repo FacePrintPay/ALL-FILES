@@ -60,6 +60,3 @@ and just do it. If you need something more sophisticated, then you should be abl
 reasonable amount of effort and no surprises.
 
 That is the core design principle behind NoSQLBench. We hope you like it.
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=index.md

@@ -31,5 +31,3 @@ Multiple LORA adapters can be applied by passing multiple `--lora FNAME` or `--l
     --lora-scaled lora_task_A.gguf 0.5 \
     --lora-scaled lora_task_B.gguf 0.5
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

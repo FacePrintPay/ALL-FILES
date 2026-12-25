@@ -39,5 +39,3 @@ If this is a major or minor release (e.g. X.0.0 or X.Y.0) then there are a few m
    - Cons: negative comments are common and people take this as a chance to complain about Homebrew (regardless of their usage)
 
 Please do not manually create a release based on older commits on the `master` branch. It's very hard to judge whether these have been sufficiently tested by users or if they will cause negative side effects with the current state of Homebrew/homebrew-core. If a new branch is needed ASAP but there are things on `master` that cannot be released yet (e.g. new deprecations and you want to make a patch release) then revert the relevant PRs, follow the process above and then revert the reverted PRs to reapply them on `master`.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Releases.md

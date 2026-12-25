@@ -171,5 +171,3 @@ work with researchers to coordinate disclosure timing and credit.
 - Development dependencies allow semver-compatible ranges
 - All dependencies are reviewed before addition
 - Deprecated dependencies are replaced within 90 days
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SECURITY.md

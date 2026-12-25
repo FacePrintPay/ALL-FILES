@@ -65,5 +65,3 @@ You can get `pkg-config` to print the default search path with:
 ```sh
 pkg-config --variable pc_path pkg-config
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=How-to-Build-Software-Outside-Homebrew-with-Homebrew-keg-only-Dependencies.md

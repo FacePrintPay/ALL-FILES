@@ -21,5 +21,3 @@ If a pull request needs its commit messages changed in a way that autosquash doe
 1. Ensure the job has already completed successfully.
 2. Run `brew pr-pull 12345` where `12345` is the pull request number (or URL).
 3. Amend any relevant commits if needed, then run `git push` to push the commits.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Brew-Test-Bot-For-Core-Contributors.md

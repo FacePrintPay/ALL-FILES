@@ -23,5 +23,3 @@ Note: The vocabulary for `stories260K.bin` should be its own tokenizer `tok512.b
 Now you can use the model with a command like:
 
 `$ ./llama-cli -m stories42M.gguf.bin -p "One day, Lily met a Shoggoth" -n 500 -c 256`
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

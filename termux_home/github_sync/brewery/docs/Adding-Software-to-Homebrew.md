@@ -370,5 +370,3 @@ If earlier you set the variable `HOMEBREW_NO_AUTO_UPDATE` and `HOMEBREW_NO_INSTA
 unset HOMEBREW_NO_AUTO_UPDATE
 unset HOMEBREW_NO_INSTALL_FROM_API
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Adding-Software-to-Homebrew.md

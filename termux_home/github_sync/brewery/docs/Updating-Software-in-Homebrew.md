@@ -11,5 +11,3 @@ However, some updates require additional changes to the package. You can look ba
 Once you've created the pull request in the appropriate Homebrew repository your commit(s) will be tested on our continuous integration servers, showing a green check mark if everything passed or a red X if there were failures. Maintainers will review your pull request and provide feedback about any changes that need to be made before it can be merged.
 
 We appreciate your help in keeping Homebrew's repositories up to date as new versions of software are released!
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Updating-Software-in-Homebrew.md

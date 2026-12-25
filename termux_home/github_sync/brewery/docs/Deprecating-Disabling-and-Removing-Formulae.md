@@ -108,5 +108,3 @@ A poorly-worded example of a custom reason would be:
 # Error: <formula> has been disabled because it invalid license!
 disable! date: "2020-01-01", because: "invalid license"
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Deprecating-Disabling-and-Removing-Formulae.md

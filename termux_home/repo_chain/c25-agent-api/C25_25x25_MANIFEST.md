@@ -85,5 +85,3 @@ bash ./scripts/start_mesh.sh
 # 3. Verify Agent Status
 curl http://localhost:3002/agents/status
 curl http://localhost:3003/pathos/heartbeat
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=C25_25x25_MANIFEST.md

@@ -193,8 +193,3 @@ simply that you must add the fully-qualified class name of your ActivityType
 implementations to the META-INF/services/io.nosqlbench.activityapi.ActivityType
 file of your built jar. A maven plugin automates this during build, and is
 explained in further detail in the dev guides.
-
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=activity_internals.md

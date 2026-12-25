@@ -33,5 +33,3 @@ It's always good to validate your work against the pull requests that bumped the
 * `3.11.9 -> 3.11.11` [stargate/stargate#1507](https://github.com/stargate/stargate/pull/1507)
 * `3.11.8 -> 3.11.9` [stargate/stargate#1337](https://github.com/stargate/stargate/pull/1337) & [stargate/stargate#1346](https://github.com/stargate/stargate/pull/1346)
 * `3.11.6 -> 3.11.8` [stargate/stargate#938](https://github.com/stargate/stargate/pull/938)
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

@@ -486,5 +486,3 @@ This log documents changes between stable versions.
 * New syntax for ~/.ranger/keys.py
 * Several user contributions
 * And tons of general improvements
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=CHANGELOG.md

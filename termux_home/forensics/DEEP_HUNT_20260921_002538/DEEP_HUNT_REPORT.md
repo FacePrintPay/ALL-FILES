@@ -18,5 +18,3 @@ Searching logs for enterprise LLM crawlers hitting your infrastructure...
 - No hits found
 
 ### Crawler: CCBot
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=DEEP_HUNT_REPORT.md

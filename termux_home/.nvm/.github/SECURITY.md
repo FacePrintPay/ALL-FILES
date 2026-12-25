@@ -25,5 +25,3 @@ We meet 65% of the “gold” criteria. The gaps are as follows:
 ## Threat Model
 
 See [THREAT_MODEL.md](./THREAT_MODEL.md).
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=SECURITY.md

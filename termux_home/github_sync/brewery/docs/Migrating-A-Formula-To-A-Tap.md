@@ -9,5 +9,3 @@ There are times when we may wish to migrate a formula from one tap into another 
 Congratulations, you've moved a formula to another tap!
 
 For Homebrew maintainers, formulae should only ever be migrated into and within the Homebrew organisation (e.g. from `homebrew/core` to `homebrew/cask`, or from a third-party tap to `homebrew/core`), and never out of it.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Migrating-A-Formula-To-A-Tap.md

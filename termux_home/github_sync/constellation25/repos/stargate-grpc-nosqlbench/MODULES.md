@@ -39,7 +39,3 @@ naming conventions have been adopted:
 All runtime packaging and bundling is done in the `nb` module. It produces a Linux binary
   in target/eb. If you are doing testing and need to have a classpath that includes all th
   bundled modules together, then use the `nb` module as your classpath module.
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=MODULES.md

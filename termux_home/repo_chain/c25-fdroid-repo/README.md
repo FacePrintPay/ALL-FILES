@@ -28,4 +28,3 @@ python run_mesh.py
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
 ## 📄 License
 MIT License - see [LICENSE](./LICENSE) for details.` did not appear verbatim in /workspace/README.md.
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md

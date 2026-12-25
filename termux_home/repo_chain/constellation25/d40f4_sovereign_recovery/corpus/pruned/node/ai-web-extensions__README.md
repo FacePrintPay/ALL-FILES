@@ -639,5 +639,3 @@ Type @you in browser address bar to get results from You.com AI.
 [Discuss](https://github.com/adamlui/ai-web-extensions/discussions) /
 [Contact author](https://github.com/adamlui) /
 <a href="#top">Back to top ↑</a>
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ai-web-extensions__README.md

@@ -32,5 +32,3 @@ A passed build that's been approved to merge looks like this:
 ---
 
 On failed or passed builds you can click the "Details" link for each check to view its output in GitHub Actions.
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=Brew-Test-Bot.md

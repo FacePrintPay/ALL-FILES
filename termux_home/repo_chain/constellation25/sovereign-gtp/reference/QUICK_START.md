@@ -51,5 +51,3 @@ python3 totalrecall/logger.py --verify
 - Tasks not processing? Verify tasks/incoming/ has JSON files
 - No outputs? Check agent has write permissions to outputs/
 - Chain broken? Run python3 totalrecall/logger.py --verify
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=QUICK_START.md

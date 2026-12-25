@@ -295,5 +295,3 @@ npm run trace:view        # Open Jaeger
 
 *Part of the C25 Sovereign Path Mesh Ecosystem*  
 *Last Updated: 2026-06-26*
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=ROUTING_ARCHITECTURE.md

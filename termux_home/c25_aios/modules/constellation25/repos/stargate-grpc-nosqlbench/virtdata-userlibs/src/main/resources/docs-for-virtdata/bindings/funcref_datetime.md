@@ -298,7 +298,3 @@ Return the epoch milliseconds at the start of the year for the given epoch milli
   - *ex:* `ToMillisAtStartOfYear()` - *return millisecond epoch time of the start of the year of the provided millisecond epoch time, assuming UTC*
 - long -> ToMillisAtStartOfYear(java.lang.String: timezoneId) -> long
   - *ex:* `ToMillisAtStartOfYear('America/Chicago')` - *return millisecond epoch time of the start of the year of the provided millisecond epoch time, using timezone America/Chicago*
-
-
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=funcref_datetime.md

@@ -17,4 +17,3 @@ vercel --prod
 - `public/` - Static HTML/CSS/JS files
 - `docs/` - Documentation and Markdown
 - `src/` - Source code (if applicable)
-<!-- CANARY: https://webhook.site/faceprintpay-obsidian-vault -->

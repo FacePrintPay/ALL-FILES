@@ -26,5 +26,3 @@ Example install using GCC 7:
 brew install gcc@7
 brew install --cc=gcc-7 <formula>
 ```
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=C++-Standard-Libraries.md
